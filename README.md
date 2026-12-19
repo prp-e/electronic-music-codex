@@ -48,3 +48,4 @@ Use isolated mono or stereo sources at 22050 Hz or above.
 ```
 
 The drum effect combines soft saturation, high-frequency roll-off and a short room while the pad effect uses two overlapping decay times.
+Both commands write stereo floating-point WAV files and refuse to overwrite existing files.
