@@ -63,3 +63,4 @@ Build the kick from a decaying sine with a rapid downward pitch envelope and use
 Let sustained sub notes fill the spaces between kicks and add a restrained second harmonic for small speakers.
 Start with a kick-triggered bass dip recovering over roughly 150 to 220 milliseconds and adjust it against the groove.
 Keep bass centered below about 120 Hz and investigate masking before cutting either instrument.
+Move the brightest resonant sequence behind the lead when its filter sweep dominates the melody.
