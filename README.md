@@ -33,3 +33,5 @@ Run the following command from the skill folder with a new destination path.
 ```sh
 .venv/bin/python scripts/sketch.py "$HOME/Music/first-sketch" --bpm 92
 ```
+
+The renderer writes a 32-bar stereo sketch and four synchronized 24-bit WAV stems at 48 kHz.
