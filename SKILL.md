@@ -33,3 +33,5 @@ Treat a short preview as evidence about that passage only.
 State which excerpts were auditioned and distinguish listening from meter readings when reporting results.
 
 ## Write the arrangement
+
+Run `python scripts/sketch.py work/sketch --bpm 92` with a fresh output directory to hear a deterministic starting point.
