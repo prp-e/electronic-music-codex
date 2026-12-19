@@ -37,3 +37,5 @@ Run the following command from the skill folder with a new destination path.
 The renderer writes a 32-bar stereo sketch and four synchronized 24-bit WAV stems at 48 kHz.
 The example cycles through Dm, B♭, F and Am with staggered drum entrances and a quieter final passage.
 Edit a project copy of the renderer to create a different score or arrangement.
+
+## Process your own stems
