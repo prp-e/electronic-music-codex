@@ -51,3 +51,4 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 - At 12, introduce a rounded electronic kick with room for its pitch sweep to settle.
 - At 16, add a short synthesized snare on beat three.
 - At 20, introduce closed hats and occasional triplet or 32nd-note fills at phrase endings.
+- At 24, bring forward a three-note call and let a softer synth answer in the gaps.
