@@ -11,3 +11,4 @@ Use Codex with local shell access for rendering and a writable project directory
 Run the bundled scripts with Python 3.10 or newer, NumPy, SciPy and SoundFile.
 From the skill directory, create a virtual environment with `python3 -m venv .venv` and install dependencies with `.venv/bin/python -m pip install -r requirements.txt`.
 Use the environment’s Python interpreter in place of `python` in the commands below.
+Install FFmpeg with FFprobe for the optional loudness, encoding and format checks.
