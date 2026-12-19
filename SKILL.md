@@ -66,3 +66,4 @@ Keep bass centered below about 120 Hz and investigate masking before cutting eit
 Move the brightest resonant sequence behind the lead when its filter sweep dominates the melody.
 Try alternating dotted-eighth echoes at three quarters of a beat and quieter half-beat replies with filtered feedback.
 Create granular pad movement from windowed fragments of the pitched source with overlapping envelopes, subtle detuning and independent stereo placement.
+Keep noise swells on a separate return so they can be reduced without dulling the hats.
