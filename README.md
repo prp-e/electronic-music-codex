@@ -19,3 +19,5 @@ python3 -m venv .venv
 Restart Codex so the new skill appears in the picker.
 FFmpeg and FFprobe are optional for export and loudness checks.
 The bundled scripts use NumPy, SciPy and SoundFile and can run offline after setup.
+
+## Try it in Codex
