@@ -58,3 +58,5 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 - Through 88, leave a sustained pad and let the last chord decay without an abrupt cut.
 
 ## Design the sound
+
+Build the kick from a decaying sine with a rapid downward pitch envelope and use a shorter noise burst for the snare.
