@@ -15,3 +15,5 @@ Install FFmpeg with FFprobe for the optional loudness, encoding and format check
 The sketch and effects run offline without API keys, plugins, samples or model downloads.
 Use an existing compatible environment or install libsndfile if the platform lacks a SoundFile wheel with that library.
 Run `python scripts/check.py` to test silence, reverb decay, timing and stem reconstruction.
+
+## Establish the brief
