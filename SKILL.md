@@ -8,3 +8,4 @@ description: Compose, arrange, revise, mix and master original electronic instru
 ## Installation requirements
 
 Use Codex with local shell access for rendering and a writable project directory for audio.
+Run the bundled scripts with Python 3.10 or newer, NumPy, SciPy and SoundFile.
