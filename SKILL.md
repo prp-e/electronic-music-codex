@@ -89,3 +89,4 @@ Use `ffmpeg -hide_banner -i mix.wav -af ebur128=peak=true -f null -` to inspect 
 For spacious psybient, start near −15 LUFS integrated with a limiter ceiling near −1.6 dBTP and adapt to the requested destination.
 Preserve intentional dark tones and dynamic contrasts when an EDM reference curve suggests extra brightness or compression.
 Check the decoded lossy export separately for peak overshoot, clicks, silence and timing.
+Deliver the requested formats with a clear version name and report any unverified listening or playback conditions.
