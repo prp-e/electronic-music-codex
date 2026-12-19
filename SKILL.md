@@ -25,3 +25,5 @@ When other local production tools are available, use them for their strengths an
 Use local synthesis by default and keep external reference recordings separate from the material being rendered.
 
 ## Compare by ear and by measurement
+
+Compare an authorized reference with the current mix at matched loudness over corresponding musical sections.
