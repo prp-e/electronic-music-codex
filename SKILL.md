@@ -30,3 +30,4 @@ Compare an authorized reference with the current mix at matched loudness over co
 Listen for the element carrying the pulse, the length of bass notes, the depth of the lead and the space between phrases.
 Measure stereo correlation, low-frequency mono compatibility, band energy, crest factor and integrated loudness before deciding which differences matter.
 Treat a short preview as evidence about that passage only.
+State which excerpts were auditioned and distinguish listening from meter readings when reporting results.
