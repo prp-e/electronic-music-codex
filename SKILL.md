@@ -80,3 +80,5 @@ Replace the original stem with the processed result and keep all files aligned f
 Use `--tail 6` only when the extra seconds fit the brief and pad the remaining stems to match.
 When a constant hiss intrudes, mute the noise generator and its sends before applying broadband EQ.
 Lower individual transition swells separately and audition the opening, busiest section and ending again.
+
+## Mix and deliver
