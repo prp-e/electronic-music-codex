@@ -27,3 +27,4 @@ Use local synthesis by default and keep external reference recordings separate f
 ## Compare by ear and by measurement
 
 Compare an authorized reference with the current mix at matched loudness over corresponding musical sections.
+Listen for the element carrying the pulse, the length of bass notes, the depth of the lead and the space between phrases.
