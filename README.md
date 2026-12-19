@@ -7,3 +7,11 @@ It includes an editable psybient sketch, a drum processor, a stereo pad reverb a
 
 You need Git, Codex and Python 3.10 or newer for this installation method.
 Run these commands in a macOS or Linux shell to install the skill and its Python dependencies.
+
+```sh
+git clone https://github.com/prp-e/electronic-music-codex.git "${CODEX_HOME:-$HOME/.codex}/skills/electronic-music-codex"
+cd "${CODEX_HOME:-$HOME/.codex}/skills/electronic-music-codex"
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python scripts/check.py
+```
