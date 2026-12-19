@@ -1,0 +1,4 @@
+interface:
+  display_name: "Electronic Music Codex"
+  short_description: "Compose, arrange and mix electronic instrumentals"
+  default_prompt: "Use $electronic-music-codex to build a psybient instrumental with a slow ambient opening and a gradual drum entrance."
