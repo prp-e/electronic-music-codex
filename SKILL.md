@@ -20,3 +20,4 @@ Run `python scripts/check.py` to test silence, reverb decay, timing and stem rec
 
 Identify the requested duration, mood, tempo, key, chord order, instrumental palette and delivery formats.
 For revisions, start from the preferred mix and preserve approved notes, timing and timbres unless the requested edit changes them.
+Keep the original render, editable score, random seed, dry stems and effects settings in a versioned work directory.
