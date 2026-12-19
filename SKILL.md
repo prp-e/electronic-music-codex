@@ -13,3 +13,4 @@ From the skill directory, create a virtual environment with `python3 -m venv .ve
 Use the environment’s Python interpreter in place of `python` in the commands below.
 Install FFmpeg with FFprobe for the optional loudness, encoding and format checks.
 The sketch and effects run offline without API keys, plugins, samples or model downloads.
+Use an existing compatible environment or install libsndfile if the platform lacks a SoundFile wheel with that library.
