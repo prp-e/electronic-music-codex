@@ -51,3 +51,4 @@ The drum effect combines soft saturation, high-frequency roll-off and a short ro
 Both commands write stereo floating-point WAV files and refuse to overwrite existing files.
 The default output length matches the input so that stems remain synchronized.
 Use the optional `--tail` argument to append up to 15 seconds for reverb decay.
+Check levels before playback because floating-point output can exceed full scale.
