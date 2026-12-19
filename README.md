@@ -39,3 +39,5 @@ The example cycles through Dm, B♭, F and Am with staggered drum entrances and 
 Edit a project copy of the renderer to create a different score or arrangement.
 
 ## Process your own stems
+
+Use isolated mono or stereo sources at 22050 Hz or above.
