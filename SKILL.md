@@ -54,3 +54,4 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 - At 24, bring forward a three-note call and let a softer synth answer in the gaps.
 - At 40, thin the sequence and bass articulation while a quiet pulse continues.
 - At 56, open the filter and change the syncopation or register so the peak has a distinct identity.
+- Between 68 and 76, withdraw percussion in stages and extend the last melodic echoes.
