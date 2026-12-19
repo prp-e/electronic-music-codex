@@ -77,3 +77,4 @@ The pad return decays over about 10.8 seconds in the low mids and 6.3 seconds in
 Automate the return toward 0.8 in exposed passages and 0.45 in busy sections when chord changes become cloudy.
 The wet control scales the return while the processed direct signal remains present.
 Replace the original stem with the processed result and keep all files aligned from sample zero.
+Use `--tail 6` only when the extra seconds fit the brief and pad the remaining stems to match.
