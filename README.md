@@ -21,3 +21,5 @@ FFmpeg and FFprobe are optional for export and loudness checks.
 The bundled scripts use NumPy, SciPy and SoundFile and can run offline after setup.
 
 ## Try it in Codex
+
+> Use $electronic-music-codex to write a four-minute instrumental in D minor with a slow ambient opening, a deep electronic groove and a quiet ending.
