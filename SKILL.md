@@ -9,3 +9,4 @@ description: Compose, arrange, revise, mix and master original electronic instru
 
 Use Codex with local shell access for rendering and a writable project directory for audio.
 Run the bundled scripts with Python 3.10 or newer, NumPy, SciPy and SoundFile.
+From the skill directory, create a virtual environment with `python3 -m venv .venv` and install dependencies with `.venv/bin/python -m pip install -r requirements.txt`.
