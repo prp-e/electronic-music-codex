@@ -84,3 +84,4 @@ Lower individual transition swells separately and audition the opening, busiest 
 ## Mix and deliver
 
 Print separate drum, bass, atmosphere, sequence, melody and shared effects buses for a full session.
+Sum them at unity and compare the result with the premaster before any final limiting.
