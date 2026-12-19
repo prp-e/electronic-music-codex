@@ -6,3 +6,5 @@ description: Compose, arrange, revise, mix and master original electronic instru
 # Electronic Music Codex
 
 ## Installation requirements
+
+Use Codex with local shell access for rendering and a writable project directory for audio.
