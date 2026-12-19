@@ -49,3 +49,4 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 
 - At 0, fade in detuned pads with slow filter movement and a distant harmonic layer.
 - At 12, introduce a rounded electronic kick with room for its pitch sweep to settle.
+- At 16, add a short synthesized snare on beat three.
