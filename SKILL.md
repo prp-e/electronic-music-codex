@@ -69,3 +69,5 @@ Create granular pad movement from windowed fragments of the pitched source with 
 Keep noise swells on a separate return so they can be reduced without dulling the hats.
 
 ## Finish isolated stems
+
+Run `python scripts/finish.py drums dry-drums.wav soft-drums.wav --wet 0.18` for gentle saturation, a parallel roll-off near 5850 Hz and a short filtered room.
