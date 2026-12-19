@@ -82,3 +82,5 @@ When a constant hiss intrudes, mute the noise generator and its sends before app
 Lower individual transition swells separately and audition the opening, busiest section and ending again.
 
 ## Mix and deliver
+
+Print separate drum, bass, atmosphere, sequence, melody and shared effects buses for a full session.
