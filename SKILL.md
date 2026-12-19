@@ -44,3 +44,5 @@ Check each chord boundary for sustained clashes, especially after pitch shifting
 For synthwave, try a more immediate backbeat, octave bass and a brighter answering lead while retaining the same contrast between sections.
 
 ## Build a gradual psybient arc
+
+Use the following zero-based bar offsets as an optional full-length arrangement independent of the shorter sketch.
