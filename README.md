@@ -23,3 +23,5 @@ The bundled scripts use NumPy, SciPy and SoundFile and can run offline after set
 ## Try it in Codex
 
 > Use $electronic-music-codex to write a four-minute instrumental in D minor with a slow ambient opening, a deep electronic groove and a quiet ending.
+
+> Use $electronic-music-codex to soften my drum stem and give my pads a long stereo decay while preserving the original arrangement.
