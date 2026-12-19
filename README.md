@@ -29,3 +29,7 @@ The bundled scripts use NumPy, SciPy and SoundFile and can run offline after set
 ## Render a sketch
 
 Run the following command from the skill folder with a new destination path.
+
+```sh
+.venv/bin/python scripts/sketch.py "$HOME/Music/first-sketch" --bpm 92
+```
