@@ -42,3 +42,5 @@ One tested progression holds Dm, B♭, F and Am for two bars each and repeats th
 Voice adjacent chords around common tones and rewrite the sub, arpeggio and replies against the new roots when reharmonizing.
 Check each chord boundary for sustained clashes, especially after pitch shifting or adding long delays.
 For synthwave, try a more immediate backbeat, octave bass and a brighter answering lead while retaining the same contrast between sections.
+
+## Build a gradual psybient arc
