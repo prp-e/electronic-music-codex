@@ -48,3 +48,4 @@ For synthwave, try a more immediate backbeat, octave bass and a brighter answeri
 Use the following zero-based bar offsets as an optional full-length arrangement independent of the shorter sketch.
 
 - At 0, fade in detuned pads with slow filter movement and a distant harmonic layer.
+- At 12, introduce a rounded electronic kick with room for its pitch sweep to settle.
