@@ -54,3 +54,5 @@ Use the optional `--tail` argument to append up to 15 seconds for reverb decay.
 Check levels before playback because floating-point output can exceed full scale.
 
 ## Production guide
+
+[SKILL.md](SKILL.md) covers reference comparisons, chord voicing, an 88-bar arrangement, bass and kick separation, effects automation and mastering checks.
