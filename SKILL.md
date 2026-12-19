@@ -78,3 +78,4 @@ Automate the return toward 0.8 in exposed passages and 0.45 in busy sections whe
 The wet control scales the return while the processed direct signal remains present.
 Replace the original stem with the processed result and keep all files aligned from sample zero.
 Use `--tail 6` only when the extra seconds fit the brief and pad the remaining stems to match.
+When a constant hiss intrudes, mute the noise generator and its sends before applying broadband EQ.
