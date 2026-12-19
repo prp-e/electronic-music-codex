@@ -56,3 +56,4 @@ Check levels before playback because floating-point output can exceed full scale
 ## Production guide
 
 [SKILL.md](SKILL.md) covers reference comparisons, chord voicing, an 88-bar arrangement, bass and kick separation, effects automation and mastering checks.
+The repository contains original synthesis code and excludes commercial recordings and sample packs.
