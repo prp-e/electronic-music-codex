@@ -60,3 +60,4 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 ## Design the sound
 
 Build the kick from a decaying sine with a rapid downward pitch envelope and use a shorter noise burst for the snare.
+Let sustained sub notes fill the spaces between kicks and add a restrained second harmonic for small speakers.
