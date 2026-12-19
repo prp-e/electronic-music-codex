@@ -23,3 +23,5 @@ For revisions, start from the preferred mix and preserve approved notes, timing 
 Keep the original render, editable score, random seed, dry stems and effects settings in a versioned work directory.
 When other local production tools are available, use them for their strengths and exchange time-aligned WAV stems and MIDI between stages.
 Use local synthesis by default and keep external reference recordings separate from the material being rendered.
+
+## Compare by ear and by measurement
