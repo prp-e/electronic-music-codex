@@ -86,3 +86,4 @@ Lower individual transition swells separately and audition the opening, busiest 
 Print separate drum, bass, atmosphere, sequence, melody and shared effects buses for a full session.
 Sum them at unity and compare the result with the premaster before any final limiting.
 Use `ffmpeg -hide_banner -i mix.wav -af ebur128=peak=true -f null -` to inspect integrated loudness, loudness range and true peak.
+For spacious psybient, start near −15 LUFS integrated with a limiter ceiling near −1.6 dBTP and adapt to the requested destination.
