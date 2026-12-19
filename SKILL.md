@@ -38,3 +38,4 @@ Run `python scripts/sketch.py work/sketch --bpm 92` with a fresh output director
 Copy the scripts into the project before editing the chord voicings, motif, bar ranges or synthesizers for a new piece.
 Translate a time limit into bars with `seconds = bars × beats_per_bar × 60 / BPM + tail`.
 For a four-minute psybient brief, try 88 bars of 4/4 at 92 BPM with a short final decay.
+One tested progression holds Dm, B♭, F and Am for two bars each and repeats the cycle eleven times.
