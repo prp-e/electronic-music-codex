@@ -17,3 +17,5 @@ Use an existing compatible environment or install libsndfile if the platform lac
 Run `python scripts/check.py` to test silence, reverb decay, timing and stem reconstruction.
 
 ## Establish the brief
+
+Identify the requested duration, mood, tempo, key, chord order, instrumental palette and delivery formats.
