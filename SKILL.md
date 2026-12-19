@@ -4,3 +4,5 @@ description: Compose, arrange, revise, mix and master original electronic instru
 ---
 
 # Electronic Music Codex
+
+## Installation requirements
