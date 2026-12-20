@@ -38,6 +38,7 @@ The renderer writes a 32-bar stereo sketch and four synchronized 24-bit WAV stem
 The example cycles through Dm, B♭, F and Am with staggered drum entrances and a quieter final passage.
 Once the drums enter, the kick lands on every quarter note, the snare joins on beat three and the closed hats enter on the offbeats.
 The sketch keeps each drum voice at a fixed level and stereo position without automatic fills.
+The self-test checks the programmed positions of all 180 drum hits and the rendered kick and hat attacks.
 Edit a project copy of the renderer to create a different score or arrangement.
 
 ## Process your own stems
