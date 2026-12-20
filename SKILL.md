@@ -65,6 +65,7 @@ Let the piano breathe around the beat and develop the arrangement through voicin
 Calculate each drum onset from its absolute beat using `round(beat_position * 60 * sample_rate / BPM)` to prevent cumulative rounding drift.
 For a timing repair, compare the drum events with the grid and inspect the rendered attacks for leading silence or effect latency.
 When correcting only percussion, reuse the approved non-drum stems and verify that their audio is unchanged before mastering.
+Audition the solo drum stem and the full mix across a section change to catch stray hits and echoes that sound like extra beats.
 
 ## Design the sound
 
