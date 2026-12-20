@@ -57,6 +57,10 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 - Between 68 and 76, withdraw percussion in stages and extend the last melodic echoes.
 - Through 88, leave a sustained pad and let the last chord decay without an abrupt cut.
 
+## Keep the pulse steady
+
+For calm psychill and atmospheric psybient, default to a straight grid with fixed velocity and pan for each drum voice.
+
 ## Design the sound
 
 Build the kick from a decaying sine with a rapid downward pitch envelope and use a shorter noise burst for the snare.
