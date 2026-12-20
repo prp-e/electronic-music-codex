@@ -30,6 +30,11 @@ def check():
             assert rate == RATE and audio.shape == total.shape
             assert np.isfinite(audio).all() and .001 < np.max(abs(audio)) < 1
             if name == "drums":
+                for pos, voice in events:
+                    if voice == "snare":
+                        continue
+                    start = round(pos * RATE / 2)
+                    assert np.max(abs(audio[start:start+RATE//200])) > .002, (pos, voice)
                 assert np.max(abs(audio[:8*RATE])) < 2e-7
                 assert np.max(abs(audio[58*RATE:])) < 2e-7
             if name == "sketch":
