@@ -9,6 +9,15 @@ RATE = 48000
 CHORDS = [(38, 53, 57, 62), (34, 53, 58, 62), (29, 53, 57, 60), (33, 52, 57, 60)]
 
 
+def drum_grid():
+    for quarter in range(16, 112):
+        yield quarter, "kick"
+        if 24 <= quarter < 104 and quarter % 4 == 2:
+            yield quarter, "snare"
+        if 32 <= quarter < 96:
+            yield quarter + .5, "hat"
+
+
 def render(folder, bpm):
     beat = 60 / bpm
     frames = round(RATE * (128 * beat + 6))
@@ -26,6 +35,18 @@ def render(folder, bpm):
     def phase(t, midi):
         return 2 * np.pi * 440 * 2 ** ((midi - 69) / 12) * t
 
+    t = axis(.49)
+    p = 2*np.pi*(44*t + 1.8*(1-np.exp(-t/.014)))
+    kick = .49*np.sin(p)*np.exp(-(t/.135)**1.8)
+    t = axis(.35)
+    snap = band(rng.normal(size=len(t)), RATE, (900, 6900), "bandpass")
+    snare = .15*(np.sin(2*np.pi*182*t)+snap)*np.exp(-t/.055)
+    t = axis(.11)
+    hat = .071*band(rng.normal(size=len(t)), RATE, 4500, "highpass")*np.exp(-t/.024)
+    kit = {"kick": (kick, 0), "snare": (snare, 0), "hat": (hat, .09)}
+    for position, voice in drum_grid():
+        add(drums, position, *kit[voice])
+
     for bar in range(32):
         pos = bar * 4
         root, *tones = CHORDS[(bar // 2) % 4]
@@ -37,27 +58,11 @@ def render(folder, bpm):
                     p = phase(t, pitch) * (1 + side * .0019)
                     add(pads, pos, .033 * env * np.sin(p + .29 * np.sin(2*p)), side * .68)
         if 4 <= bar < 28:
-            for offset in ([0, 2] if bar < 12 or bar >= 24 else [0, 1, 2, 3]):
-                t = axis(.49)
-                p = 2*np.pi*(44*t + 1.8*(1-np.exp(-t/.014)))
-                add(drums, pos+offset, .49*np.sin(p)*np.exp(-(t/.135)**1.8))
             t = axis(4 * beat)
             p = phase(t, root)
             env = np.sin(np.pi*t/(4*beat))**.45
             duck = 1 - .72*np.exp(-((t % beat)/.13)**2)
             add(bass, pos, .16*env*duck*np.tanh(1.5*np.sin(p)))
-        if 6 <= bar < 26:
-            t = axis(.35)
-            snap = band(rng.normal(size=len(t)), RATE, (900, 6900), "bandpass")
-            add(drums, pos+2, .15*(np.sin(2*np.pi*182*t)+snap)*np.exp(-t/.055))
-        if 8 <= bar < 24:
-            offsets = [i+.5 for i in range(4)]
-            if bar % 4 == 3:
-                offsets = offsets[:-1] + [3+i/6 for i in range(6)]
-            for j, offset in enumerate(offsets):
-                t = axis(.11)
-                hat = band(rng.normal(size=len(t)), RATE, 4500, "highpass")
-                add(drums, pos+offset, .071*hat*np.exp(-t/.024), .28*(-1)**j)
         if 10 <= bar < 27:
             line = [(.25, 0), (1, 2), (1.75, 1), (3.25, 0)]
             if bar % 2:
