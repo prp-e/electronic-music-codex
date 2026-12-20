@@ -63,6 +63,7 @@ For calm psychill and atmospheric psybient, default to a straight grid with fixe
 Reserve drum swing, timing jitter, ghost notes, fills and rolls for explicit requests.
 Let the piano breathe around the beat and develop the arrangement through voicing, texture and dynamics.
 Calculate each drum onset from its absolute beat using `round(beat_position * 60 * sample_rate / BPM)` to prevent cumulative rounding drift.
+For a timing repair, compare the drum events with the grid and inspect the rendered attacks for leading silence or effect latency.
 
 ## Design the sound
 
