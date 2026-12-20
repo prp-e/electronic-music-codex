@@ -71,7 +71,7 @@ Keep noise swells on a separate return so they can be reduced without dulling th
 ## Finish isolated stems
 
 Run `python scripts/finish.py drums dry-drums.wav soft-drums.wav --wet 0.18` for gentle saturation, a parallel roll-off near 5850 Hz and a short filtered room.
-Preserve the kick fundamental and compare the softened snare against the quietest hat rolls.
+Preserve the kick fundamental and check that the softened snare leaves the offbeat hats audible.
 Run `python scripts/finish.py pads dry-pads.wav long-pads.wav --wet 0.62` for a stereo drone with 48 ms of pre-delay.
 The pad return decays over about 10.8 seconds in the low mids and 6.3 seconds in the upper band.
 Automate the return toward 0.8 in exposed passages and 0.45 in busy sections when chord changes become cloudy.
