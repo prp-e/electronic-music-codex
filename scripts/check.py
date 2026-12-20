@@ -4,10 +4,17 @@ from tempfile import TemporaryDirectory
 import numpy as np
 import soundfile as sf
 from finish import process
-from sketch import render, RATE
+from sketch import drum_grid, render, RATE
 
 
 def check():
+    events = list(drum_grid())
+    assert len(events) == 96 + 20 + 64
+    for voice, start, stop, step in (("kick", 16, 112, 1),
+                                     ("snare", 26, 104, 4),
+                                     ("hat", 32.5, 96, 1)):
+        positions = [pos for pos, name in events if name == voice]
+        assert positions == list(np.arange(start, stop, step)), voice
     silent = np.zeros((RATE, 2), "f")
     for mode in ("pads", "drums"):
         assert not process(silent, RATE, mode, .5).any(), mode
