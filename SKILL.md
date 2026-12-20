@@ -62,6 +62,7 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 For calm psychill and atmospheric psybient, default to a straight grid with fixed velocity and pan for each drum voice.
 Reserve drum swing, timing jitter, ghost notes, fills and rolls for explicit requests.
 Let the piano breathe around the beat and develop the arrangement through voicing, texture and dynamics.
+Calculate each drum onset from its absolute beat using `round(beat_position * 60 * sample_rate / BPM)` to prevent cumulative rounding drift.
 
 ## Design the sound
 
