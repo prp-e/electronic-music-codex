@@ -50,7 +50,7 @@ Use the following zero-based bar offsets as an optional full-length arrangement 
 - At 0, fade in detuned pads with slow filter movement and a distant harmonic layer.
 - At 12, start a rounded kick on every quarter note and keep it steady until the kick section ends.
 - At 16, add a short synthesized snare on beat three.
-- At 20, introduce closed hats and occasional triplet or 32nd-note fills at phrase endings.
+- At 20, place a closed hat halfway between successive kicks.
 - At 24, bring forward a three-note call and let a softer synth answer in the gaps.
 - At 40, thin the sequence and bass articulation while a quiet pulse continues.
 - At 56, open the filter and change the syncopation or register so the peak has a distinct identity.
